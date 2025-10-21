@@ -1,2 +1,16 @@
 
-/* Your CSS Code here. */
+/* Your CSS Code here./* Container styling */
+.main {
+  width: 200px;
+  background-color: purple;
+  border-left: 5px solid green;
+  padding: 10px;
+}
+
+/* Heading styling */
+#heading {
+  font-size: 20px;
+  color: white;
+  text-decoration: underline;
+}
+ */
